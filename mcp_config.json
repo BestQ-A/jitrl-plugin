@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "jitrl-memory": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/run_py.mjs",
+        "${PLUGIN_ROOT}/server/mcp_server.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

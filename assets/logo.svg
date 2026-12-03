@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="jitrl-accent" x1="56" y1="196" x2="200" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="55%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <linearGradient id="jitrl-arc" x1="64" y1="184" x2="188" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <!-- Trajectory arcs (slate casing + vibrant inner paths for dual-theme contrast) -->
+  <path d="M 66 184 Q 56 134 74 92 Q 112 66 174 72" stroke="#0F172A" stroke-width="12" stroke-linecap="round" fill="none" />
+  <path d="M 66 184 Q 56 134 74 92 Q 112 66 174 72" stroke="url(#jitrl-arc)" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 8" fill="none" />
+
+  <path d="M 66 184 Q 120 202 174 174 Q 194 142 184 94" stroke="#0F172A" stroke-width="12" stroke-linecap="round" fill="none" />
+  <path d="M 66 184 Q 120 202 174 174 Q 194 142 184 94" stroke="#06B6D4" stroke-width="6" stroke-linecap="round" fill="none" />
+
+  <!-- Secondary memory branch linking explored node to uplift midpoint -->
+  <path d="M 74 92 L 116 122" stroke="#0F172A" stroke-width="10" stroke-linecap="round" />
+  <path d="M 74 92 L 116 122" stroke="#10B981" stroke-width="4.5" stroke-linecap="round" />
+
+  <!-- Rising reinforcement bolt / advantage uplift path -->
+  <path d="M 66 184 L 116 122 L 136 140 L 180 78" stroke="#0F172A" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M 66 184 L 116 122 L 136 140 L 180 78" stroke="url(#jitrl-accent)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M 68 181 L 116 122 L 136 140 L 178 81" stroke="#ECFEFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85" fill="none" />
+
+  <!-- Apex advantage arrowhead -->
+  <polygon points="194,58 156,73 180,78 192,98" fill="#10B981" stroke="#0F172A" stroke-width="6" stroke-linejoin="round" />
+  <polygon points="189,64 166,73 180,76 188,89" fill="#6EE7B7" fill-opacity="0.45" />
+
+  <!-- Trajectory graph nodes -->
+  <!-- Base state node -->
+  <circle cx="66" cy="184" r="16" fill="#0F172A" />
+  <circle cx="66" cy="184" r="11" fill="#10B981" />
+  <circle cx="66" cy="184" r="4.5" fill="#ECFEFF" />
+
+  <!-- Upper explored memory node -->
+  <circle cx="74" cy="92" r="13" fill="#0F172A" />
+  <circle cx="74" cy="92" r="8.5" fill="#06B6D4" />
+  <circle cx="74" cy="92" r="3.5" fill="#ECFEFF" />
+
+  <!-- Lower candidate trajectory node -->
+  <circle cx="174" cy="174" r="13" fill="#0F172A" />
+  <circle cx="174" cy="174" r="8.5" fill="#10B981" />
+  <circle cx="174" cy="174" r="3.5" fill="#ECFDF5" />
+
+  <!-- Positive advantage uplift sparkle -->
+  <path d="M 132 54 L 136 62 L 144 66 L 136 70 L 132 78 L 128 70 L 120 66 L 128 62 Z" fill="#06B6D4" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round" />
+</svg>

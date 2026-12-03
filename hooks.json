@@ -1,0 +1,18 @@
+{
+  "jitrl-lifecycle": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/run_py.mjs ./hooks/hook_runner.py pre_invocation",
+        "timeout": 8
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./scripts/run_py.mjs ./hooks/hook_runner.py stop",
+        "timeout": 10
+      }
+    ]
+  }
+}

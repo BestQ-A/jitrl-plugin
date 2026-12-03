@@ -1,0 +1,15 @@
+{
+  "name": "jitrl",
+  "displayName": "JitRL",
+  "version": "0.2.0",
+  "author": "BestQ-A",
+  "description": "Cross-platform test-time reinforcement learning (arXiv:2601.18510) for Antigravity: non-parametric trajectory memory, advantage estimation, verbalized action ranking, and lifecycle hooks.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://arxiv.org/abs/2601.18510",
+  "repository": "https://github.com/BestQ-A/jitrl-plugin",
+  "suggestedPrompts": [
+    "查看当前 JitRL 轨迹记忆库的各领域统计与高回报经验",
+    "使用 JitRL 策略重排模式帮我规划并执行网页或桌面自动化任务",
+    "为当前工作区总结本轮排障经验并更新 JitRL 领域指导策略"
+  ]
+}
